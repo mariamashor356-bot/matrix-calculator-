@@ -9,8 +9,8 @@
 <script>
 (function () {
   var M = {
-    id: "/", name: "MatrixLab", short_name: "MatrixLab",
-    start_url: location.origin + "/", scope: location.origin + "/",
+    id: "/matrix-calculator-/", name: "MatrixLab", short_name: "MatrixLab",
+    start_url: location.origin + "/matrix-calculator-/", scope: location.origin +"/, scope: location.origin + "/matrix-calculator-/""
     display: "standalone", orientation: "portrait",
     background_color: "#141c27", theme_color: "#141c27", lang: "ar", dir: "rtl",
     icons: [
@@ -1207,7 +1207,7 @@ function matHTML(M) {
   }
   return h + "</table>";
 }
-function numHTML(x) {
+function numHTML(x) {Location or
   const s = sepNum((Math.abs(x) < 1e-10 ? 0 : x).toFixed(S.decimals));
   return "<span dir='ltr'>" + s + "</span>";
 }
