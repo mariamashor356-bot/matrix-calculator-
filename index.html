@@ -22,6 +22,7 @@
     URL.createObjectURL(new Blob([JSON.stringify(M)], { type: "application/manifest+json" }));
 })();
 </script>
+  <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js')}</script>
 <title>MatrixLab</title>
 <style>
   :root{
